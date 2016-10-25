@@ -8,7 +8,7 @@
 ### 5. check which branch or product need the modified code.
 ### 6. submit the review request in review board.(url need check subversion)
 
-****### step 2-4 is MT process.****
+__### step 2-4 is MT process.__
 
 ### after review ship it, commit code.
 ### 1.need review id;
