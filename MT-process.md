@@ -1,10 +1,9 @@
-### Maintenance module test process (draft version)
-### Preconditions
+## Maintenance module test process (draft version)
 ### Process
 ### Investigating (Suggestion)
 ### Find evidence(spec or others) to proof it is a issue
-### If yes, go to next step; But sometimes the spec is not described clearly, it is need to take more time for confirming with spec author.
-### If no, just close this issue
+### ### If yes, go to next step; But sometimes the spec is not described clearly, it is need to take more time for confirming with spec author.
+### ### If no, just close this issue
 ### Find the root cause
 ### Reproduce/Debug
 ### Svn history
