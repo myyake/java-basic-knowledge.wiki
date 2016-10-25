@@ -1,14 +1,14 @@
-Maintenance module test process (draft version)
-Preconditions
-Process
-Investigating (Suggestion)
-Find evidence(spec or others) to proof it is a issue
-If yes, go to next step; But sometimes the spec is not described clearly, it is need to take more time for confirming with spec author.
-If no, just close this issue
-Find the root cause
-Reproduce/Debug
-Svn history
-Analysis logs
+### Maintenance module test process (draft version)
+### Preconditions
+### Process
+### Investigating (Suggestion)
+### Find evidence(spec or others) to proof it is a issue
+### If yes, go to next step; But sometimes the spec is not described clearly, it is need to take more time for confirming with spec author.
+### If no, just close this issue
+### Find the root cause
+### Reproduce/Debug
+### Svn history
+### Analysis logs
 …
 Fixing
 Modify codes to fix the issue
