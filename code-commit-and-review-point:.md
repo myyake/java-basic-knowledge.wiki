@@ -1,5 +1,5 @@
-code commit and review point:
-before code commit, review is needed.
+# code commit and review point:
+## before code commit, review is needed.
 
 code review:
 1. complete code;
